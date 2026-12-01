@@ -1,0 +1,23 @@
+# Advent of Code inputs and credentials
+input.txt
+input*.txt
+inputs/
+*.input
+.env
+.env.*
+.session
+session.txt
+session.cookie
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
