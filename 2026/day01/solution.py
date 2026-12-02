@@ -33,4 +33,4 @@ if __name__ == "__main__":
     data = input_path.read_text(encoding="utf-8")
     nums = [int(num) for num in data.replace(",", " ").split()]
     print(f"Product of the three most common numbers: {product_most_common(count_nums(nums))}")
-    print(f"Product of the three least common numbers: {product_least_common(count_nums(nums))}")   
+    print(f"Product of the three least common numbers: {product_least_common(count_nums(nums))}")
