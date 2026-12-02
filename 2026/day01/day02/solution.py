@@ -19,7 +19,7 @@ def distance(program: str) -> int:
 
     return total
 
-def rearrange(program: str) -> int:
+def rearrange(program: str) -> str:
     new_program = ("r"*program.count("r")) + ("v"*program.count("v")) + ("b"*program.count("b"))  + ("g"*program.count("g"))  + ("y"*program.count("y"))  + ("o"*program.count("o"))
     return new_program
 
